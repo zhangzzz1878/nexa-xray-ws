@@ -63,3 +63,4 @@ every restart.
   because the platform only exposes the HTTPS domain.
 - Free plan: 100 GB/month, 1M requests/month, US East region.
 - Keep the node private; do not publish the UUID or share link.
+<!-- Deployed to NexaCloud project nexa-xray-ws-1 -->
